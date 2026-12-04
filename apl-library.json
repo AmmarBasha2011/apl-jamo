@@ -1,0 +1,20 @@
+{
+  "name": "jamo",
+  "package": "jamo",
+  "version": "1.0.0",
+  "title": "مكتبة jamo — مكتبة jamo للغة APL للغة APL",
+  "description": "مكتبة jamo للغة APL. كلمات عربية للغة APL تلف حزمة jamo.",
+  "entry": "jamo_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jamo"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jamo"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jamo"
+}
